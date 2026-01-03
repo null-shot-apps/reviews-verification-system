@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import DemoNav from "@/components/DemoNav";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -13,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Build anything from a chat",
-  description: "Turn chats into apps. Prompt. Ship. Repeat.",
+  title: "ShowRoom - Nigeria's Trusted Rental Platform",
+  description: "Find your perfect home with verified tenant reviews. Read honest feedback on power supply, water, flooding, security, and landlord behavior.",
 };
 
 export default function RootLayout({
@@ -27,8 +28,11 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        <DemoNav />
         {children}
       </body>
     </html>
   );
 }
+
+
